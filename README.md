@@ -1,3 +1,39 @@
+# Maven Code Finder
+
+Ứng dụng giúp người học AI đặt câu hỏi bằng tiếng Việt và tìm tới hàm Python liên quan trong kho Maven. Mở từng kết quả để đọc nguyên văn mã nguồn, tên tệp và số dòng. Mục tiêu dùng thử là ngày 18/12/2026. Bản đầu chạy trên máy với chi phí dịch vụ 0 đồng.
+
+## Chạy trên Windows
+
+```powershell
+uv run --directory D:\Maven --with-requirements requirements.txt streamlit run app.py --server.address 127.0.0.1 --server.headless true
+```
+
+Mở [ứng dụng trên máy](http://127.0.0.1:8501). Lần chạy đầu cần tải Streamlit nếu thư viện chưa có trong bộ nhớ đệm của `uv`. Việc tìm kiếm chạy cục bộ và không cần khóa API.
+
+Nhập **“Trong Maven, hàm nào kết hợp điểm từ khóa và điểm véc-tơ?”** rồi chọn **Tìm hàm**. Kết quả đã kiểm tra trên trình duyệt:
+
+| Hạng | Tệp | Hàm | Dòng |
+|---|---|---|---|
+| 1 | `truy_hoi_v1.py` | `ChiMuc.tim` | 88–122 |
+| 2 | `tro_ly_v1.py` | `main` | 56–108 |
+| 3 | `tim_kiem.py` | `tim_kiem` | 34–49 |
+
+Ở dòng 114, hàm hạng 1 thực hiện phép tính `diem = (diem_tu + diem_vector) / 2`. [Đối chiếu với mã nguồn](truy_hoi_v1.py#L114)
+
+![Giao diện tìm hàm, mở kết quả đầu để đọc phép kết hợp hai điểm ở dòng 114.](docs/code-finder.png)
+
+## Điều mình hiểu
+
+## Tiến độ
+
+- [x] Tuần 1–2 · Hoàn thành các bài thực hành tìm tài liệu.
+- [x] Tuần 3 · Mốc đầu của Code Finder: tìm hàm bằng tiếng Việt trên bốn tệp, hiển thị nguyên văn và số dòng.
+- [ ] Bản dùng thử trực tuyến trước 18/12/2026.
+
+Bài tra cứu hạn nộp và giờ mở hồ sơ Minh An được giữ trong nhật ký học. [Kế hoạch sản phẩm](docs/plan.md) · [Kết quả đã chạy](docs/progress.md)
+
+<details><summary>Học liệu Maven trước khi chuyển sang Code Finder</summary>
+
 # Xây trợ lý tìm kiếm có dẫn nguồn
 
 **Các bài thực hành**
@@ -62,3 +98,5 @@ Lịch dưới đây chuyển bốn tuần có bài giảng trong bảng bạn c
 - **Hệ sinh thái công cụ.** Đối chiếu các ví dụ đối tác trong bảng với việc cần làm như tìm web (Exa), bộ nhớ (Mem0), quan sát và đánh giá (Arize) hay giọng nói (Vapi, Deepgram). Việc tích hợp một nhà cung cấp sẽ dựa trên nhu cầu của phiên bản đang làm và ngân sách bạn chọn.
 
 Khi học cùng nhau, cuối mỗi buổi bạn có thể gửi câu hỏi đã chạy, vài dòng kết quả và một điều khác dự đoán. Mình sẽ dùng đúng ví dụ đó để giải thích luồng code, cùng sửa lỗi và chọn phần tiếp theo của sản phẩm.
+
+</details>
