@@ -12,6 +12,14 @@ Một người học AI nhập câu hỏi bằng tiếng Việt, chọn một tr
 - Ca kiểm chứng độc lập có nhãn là `ChiMuc.tim` trong `truy_hoi_v1.py` vì thân hàm trực tiếp kết hợp hai điểm. Kiểm tra thứ hạng thực đo bằng chính câu hỏi người dùng đưa ra.
 - Chạy tại máy, không gửi câu hỏi hay mã nguồn cho dịch vụ mô hình. [Nhật ký kiểm chứng](progress.md)
 
+## Chia sẻ theo chương trên GitHub
+
+- Toàn bộ dự án dùng một kho GitHub công khai. Người hướng dẫn mở đường dẫn kho và đường dẫn yêu cầu hợp nhất thay đổi (pull request, PR) để đọc bài, xem phần khác biệt và kết quả kiểm tra.
+- Mỗi chương dùng một nhánh và một PR thường, mở ở trạng thái sẵn sàng nhận xét. Các thay đổi tiếp theo của cùng chương được đẩy lên chính nhánh đó. Giữ PR mở trong thời gian người hướng dẫn phản hồi.
+- Tuần 3 dùng nhánh `feat/code-finder`. Nhánh đích phải cho thấy phần mã và tài liệu của Tuần 3 trong phần thay đổi của PR. Với một kho đích mới hoàn toàn, dùng bản bài học trước Code Finder làm điểm bắt đầu của `main`.
+- Trước khi đăng lần đầu, kiểm tra tệp và tất cả phiên bản trong lịch sử sắp công khai để tìm khóa API, tệp cấu hình bí mật, thông tin xác thực và tài liệu riêng. Khi có phát hiện, dừng đăng và chỉ báo đường dẫn liên quan.
+- README hoặc PR ghi lệnh đã chạy, câu hỏi kiểm tra và thứ hạng quan sát được. Mục **Điều mình hiểu** do chủ dự án tự viết. Sau khi đăng, mở cả đường dẫn kho và PR trong phiên không đăng nhập để kiểm tra quyền xem.
+
 ## Các mốc sau
 
 | Ngày | Đầu ra dự kiến |

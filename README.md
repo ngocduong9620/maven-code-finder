@@ -10,9 +10,19 @@ uv run --directory D:\Maven --with-requirements requirements.txt streamlit run a
 
 Mở [ứng dụng trên máy](http://127.0.0.1:8501). Lần chạy đầu cần tải Streamlit nếu thư viện chưa có trong bộ nhớ đệm của `uv`. Việc tìm kiếm chạy cục bộ và không cần khóa API.
 
-Nhập **“Trong Maven, hàm nào kết hợp điểm từ khóa và điểm véc-tơ?”** rồi chọn **Tìm hàm**. Kiểm tra dòng 114 trong `truy_hoi_v1.py`, nơi tính trung bình của hai điểm. Đổi câu hỏi để tìm một thao tác khác trong bốn tệp đã lập chỉ mục.
+Nhập **“Trong Maven, hàm nào kết hợp điểm từ khóa và điểm véc-tơ?”** rồi chọn **Tìm hàm**. Kết quả đã kiểm tra trên trình duyệt:
+
+| Hạng | Tệp | Hàm | Dòng |
+|---|---|---|---|
+| 1 | `truy_hoi_v1.py` | `ChiMuc.tim` | 88–122 |
+| 2 | `tro_ly_v1.py` | `main` | 56–108 |
+| 3 | `tim_kiem.py` | `tim_kiem` | 34–49 |
+
+Ở dòng 114, hàm hạng 1 thực hiện phép tính `diem = (diem_tu + diem_vector) / 2`. [Đối chiếu với mã nguồn](truy_hoi_v1.py#L114)
 
 ![Giao diện tìm hàm, mở kết quả đầu để đọc phép kết hợp hai điểm ở dòng 114.](docs/code-finder.png)
+
+## Điều mình hiểu
 
 ## Tiến độ
 
