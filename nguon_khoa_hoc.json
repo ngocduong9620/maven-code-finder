@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Giảng viên khóa Maven",
+    "text": "Aishwarya Naresh Reganti và Kiriti Badam giảng dạy khóa Building Agentic AI Applications with a Problem-First Approach.",
+    "url": "https://maven.com/aishwarya-kiriti/genai-system-design"
+  },
+  {
+    "title": "Bài 3 · Tìm đúng đoạn khi người hỏi dùng từ khác",
+    "text": "Ngày 8 so sánh ba cách tìm đoạn bằng từ khóa, bằng vector và kết hợp cả hai. Người học thử hỏi tiếp về một đoạn ở lượt trước.",
+    "url": "file:///D:/Maven/bai-03/README.md"
+  }
+]

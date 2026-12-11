@@ -1,0 +1,22 @@
+[
+  {
+    "title": "RAG kết hợp truy xuất và tạo câu trả lời",
+    "url": "https://arxiv.org/abs/2005.11401",
+    "text": "Với RAG, hệ thống tìm những đoạn tài liệu liên quan đến câu hỏi rồi đưa chúng cho mô hình ngôn ngữ để viết câu trả lời. Trong nghiên cứu của Lewis và cộng sự, các đoạn tài liệu được lấy từ Wikipedia."
+  },
+  {
+    "title": "MCP kết nối ứng dụng AI với công cụ",
+    "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+    "text": "MCP là viết tắt của Model Context Protocol. Giao thức này cho phép ứng dụng AI kết nối với công cụ và nguồn dữ liệu theo một chuẩn chung. Ví dụ, một trợ lý có thể gọi công cụ tìm kiếm qua một máy chủ MCP."
+  },
+  {
+    "title": "Embedding và tìm kiếm theo nghĩa",
+    "url": "https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html",
+    "text": "Embedding biểu diễn một đoạn văn bằng một dãy số gọi là vector. Khi câu hỏi và tài liệu được mã hóa vào cùng một không gian, hệ thống có thể xếp hạng các đoạn theo độ tương đồng về nghĩa, kể cả khi người hỏi dùng từ đồng nghĩa."
+  },
+  {
+    "title": "TREC đánh giá kết quả truy xuất như thế nào?",
+    "url": "https://trec.nist.gov/overview.html",
+    "text": "Trong đánh giá TREC, các nhóm dùng chung một kho tài liệu và bộ câu hỏi. Mỗi nhóm nộp danh sách kết quả đã xếp hạng. NIST tập hợp kết quả từ các nhóm, chấm mức độ liên quan của tài liệu rồi đánh giá các hệ thống."
+  }
+]
